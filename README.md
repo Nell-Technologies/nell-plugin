@@ -1,7 +1,7 @@
 # Nell
 
 Discover, listen to, organize, and create audio shows and episodes through Nell's
-remote MCP server. No local executable, API key, or CLI installation is needed.
+remote MCP server. No local executable or API key is needed.
 
 ## Connect
 
@@ -27,18 +27,19 @@ Try these prompts:
 
 - Find Nell shows about space exploration.
 - Show my saved episodes and open one to listen.
-- Help me create an audio show about a topic I choose; ask before confirming.
+- Help me create a short private audio show about a topic I choose.
 
 Generation is asynchronous. Keep the returned task and session identifiers and
-resume them instead of starting another generation. Destructive actions and show
-confirmation require explicit approval. Availability depends on account permissions.
+resume them instead of starting another generation. New shows start private by
+default. Deleting content and changing private share links require explicit
+confirmation. Availability depends on account permissions.
 
 ## What this package contains
 
-A manifest for each supported assistant, an icon and this README. Every manifest
-declares one remote MCP server, `https://mcp.nell.ai/mcp`. The package has no
-scripts, hooks, skills or local executables, runs nothing on your machine and
-stores no credentials.
+Assistant manifest configuration, the Nell icon, this README, and the Apache 2.0
+license. The package declares one remote MCP server, `https://mcp.nell.ai/mcp`.
+It has no scripts, hooks, skills, or local executables, runs nothing on your
+machine, and stores no credentials.
 
 ## Privacy and terms
 
