@@ -1,0 +1,16 @@
+{
+  "name": "nell",
+  "description": "The Nell plugin for AI assistants.",
+  "owner": {
+    "name": "Nell Technologies",
+    "email": "hey@nell.ai",
+    "url": "https://nell.ai"
+  },
+  "plugins": [
+    {
+      "name": "nell",
+      "source": "./",
+      "description": "Discover, listen to, organize, and create audio shows and episodes with Nell. Requires an existing invited Nell account."
+    }
+  ]
+}

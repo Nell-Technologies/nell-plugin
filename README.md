@@ -11,7 +11,13 @@ browser OAuth. Your assistant manages authorization; never paste tokens or
 passwords into chat. [Setup](https://agents.nell.ai/) ·
 [Support](https://agents.nell.ai/support).
 
-With Gemini CLI, install the extension instead:
+With Claude Code, install the plugin instead:
+
+```
+/plugin install nell --marketplace Nell-Technologies/nell-plugin
+```
+
+With Gemini CLI, install the extension:
 
 ```
 gemini extensions install https://github.com/Nell-Technologies/nell-plugin

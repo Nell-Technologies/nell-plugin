@@ -1,6 +1,6 @@
 {
   "name": "nell",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Discover, listen to, organize, and create audio shows and episodes with Nell. Requires an existing invited Nell account.",
   "mcpServers": {
     "nell": {
