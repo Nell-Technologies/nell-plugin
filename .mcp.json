@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nell": {
+      "type": "http",
+      "url": "https://mcp.nell.ai/mcp"
+    }
+  }
+}
